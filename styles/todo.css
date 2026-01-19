@@ -1,0 +1,139 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-size: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: black;
+  padding: 50px;
+  color: white;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+hr {
+  margin: 10px 0px;
+  border: none;
+  background-color: #2e2e2e;
+  height: 2px;
+}
+
+button {
+  cursor: pointer;
+}
+
+#todolist {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#product-count {
+  font-size: 2.3rem;
+}
+
+.actions {
+  display: flex;
+  gap: 30px;
+}
+
+.action-button {
+  background-color: white;
+  color: black;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 18px;
+  font-size: 1.3rem;
+}
+
+.product-list-container {
+  margin-bottom: 20px;
+}
+
+#product-list {
+  padding-left: 30px;
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.product-item {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  p {
+    font-size: 1.4rem;
+    text-transform: uppercase;
+  }
+}
+
+.button-delete {
+  color: black;
+  border: none;
+  border-radius: 500px;
+  width: 30px;
+  height: 30px;
+}
+
+#slider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.slider-container {
+  display: grid;
+  grid-template-columns: 100px 1fr 100px;
+  gap: 15px;
+  margin: 40px 0 20px;
+}
+
+.slider {
+  border-radius: 12px;
+  background-color: #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  P {
+    font-size: 3rem;
+  }
+}
+
+.slider-button,
+.slider-action-button {
+  border: 2px #fff solid;
+  border-radius: 12px;
+  background-color: #333;
+  color: white;
+  align-self: center;
+  justify-self: center;
+  height: 70%;
+  width: 70%;
+  font-size: 3rem;
+}
+.slider-action-button {
+  font-size: 1.5rem;
+  padding: 15px;
+  width: fit-content;
+  &.inactive {
+    color: gray;
+    border-color: gray;
+  }
+}
+
+#slider-actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}

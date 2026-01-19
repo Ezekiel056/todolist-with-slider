@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/todo.css" />
+    <script src="scripts/todo.js" defer></script>
+    <title>Ma todoliste</title>
+    <script
+      src="https://kit.fontawesome.com/616adc9fde.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <main>
+      <div id="popup-add-product" class="hidden"></div>
+
+      <section id="todolist" aria-labelledby="main-title">
+        <h1 id="main-title">Ma liste de courses</h1>
+        <p id="product-count">Ma liste contient 0 produits</p>
+        <hr />
+        <div class="actions">
+          <button class="action-button" id="add-product">
+            + Ajouter un produit
+          </button>
+          <button class="action-button" id="delete-products">
+            Vider ma liste de courses
+          </button>
+        </div>
+        <div class="product-list-container">
+          <ul id="product-list">
+            <li class="product-item">
+              <button class="button-delete">X</button>
+              <p>Product name</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <hr />
+      <section id="slider-section">
+        <div class="slider-container">
+          <button id="slider-prev" class="slider-button">
+            <i class="fa-solid fa-caret-left"></i>
+          </button>
+          <div class="slider">
+            <p id="slider-content">eee</p>
+          </div>
+          <button id="slider-next" class="slider-button">
+            <i class="fa-solid fa-caret-right"></i>
+          </button>
+        </div>
+        <div id="slider-actions">
+          <button class="slider-action-button" id="slider-play">
+            <i class="fa-solid fa-play"></i> Play
+          </button>
+          <button class="slider-action-button inactive" id="slider-stop">
+            <i class="fa-solid fa-pause"></i> Stop
+          </button>
+          <button class="slider-action-button inactive" id="slider-random">
+            <i class="fa-solid fa-dice"></i> Aléatoire
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
